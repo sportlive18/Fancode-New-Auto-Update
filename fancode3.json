@@ -1,8 +1,8 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "29/11/2026, 5:24:20 pm",
-  "total_matches": 38,
-  "live_matches": 4,
+  "updatedAt": "29/11/2026, 5:29:28 pm",
+  "total_matches": 40,
+  "live_matches": 6,
   "upcoming_matches": 34,
   "matches": [
     {
@@ -105,6 +105,39 @@
       }
     },
     {
+      "category": "Football",
+      "title": "Swansea City A.f.c. Vs Cardiff City",
+      "tournament": null,
+      "match_id": "4250019",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250019_52993_SWA_CAR_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/index.m3u8",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250019_english_hls_25ee2b17ea6016_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
+    {
       "category": "MotoGP",
       "title": "Race Day",
       "tournament": null,
@@ -131,6 +164,32 @@
             "720p": "https://in-mc-vod.fancode.com/mumbai/139989_english_hls_f5611b4dbb10682_1ta-di_h264/720p.m3u8",
             "1080p": "https://in-mc-vod.fancode.com/mumbai/139989_english_hls_f5611b4dbb10682_1ta-di_h264/1080p.m3u8"
           },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
+    {
+      "category": "Motorsports",
+      "title": "[DRM] ENG | Feature Race",
+      "tournament": null,
+      "match_id": "139661",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/F2-QATAR_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-flive.fancode.com/mumbai/139661_english_dash_88687_1drmta-di_h264/index.mpd",
+        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/139661_english_dash_88687_1drmta-di_h264/index.mpd",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": null,
           "cookie": null,
           "expires": null,
           "expire_date": null
