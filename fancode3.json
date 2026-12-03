@@ -1,47 +1,75 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "4/12/2026, 4:30:58 am",
+  "updatedAt": "4/12/2026, 4:52:36 am",
   "total_matches": 40,
-  "live_matches": 0,
-  "upcoming_matches": 40,
+  "live_matches": 2,
+  "upcoming_matches": 38,
   "matches": [
     {
       "category": "Cricket",
-      "title": "New South Wales vs Western Australia",
+      "title": "New South Wales Vs Western Australia",
       "tournament": "Sheffield Shield, 2026/27",
       "match_id": "4249677",
-      "status": "PAUSED",
+      "status": "LIVE",
       "startTime": "05:00:00 AM 03-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
-      "title": "Victoria vs Queensland",
-      "tournament": "Sheffield Shield, 2026/27",
+      "title": "Victoria Vs Queensland",
+      "tournament": null,
       "match_id": "4249678",
-      "status": "PAUSED",
-      "startTime": "05:00:00 AM 03-12-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
