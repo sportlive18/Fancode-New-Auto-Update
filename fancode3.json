@@ -1,9 +1,9 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "4/12/2026, 4:24:36 pm",
-  "total_matches": 39,
-  "live_matches": 1,
-  "upcoming_matches": 38,
+  "updatedAt": "4/12/2026, 4:30:28 pm",
+  "total_matches": 40,
+  "live_matches": 3,
+  "upcoming_matches": 37,
   "matches": [
     {
       "category": "Cricket",
@@ -39,23 +39,63 @@
       }
     },
     {
-      "category": "Cricket",
-      "title": "South Africa vs Bangladesh",
-      "tournament": "Bangladesh tour of South Africa, 2026",
-      "match_id": "4250653",
-      "status": "UPCOMING",
-      "startTime": "05:00:00 PM 04-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/SA_vs_BAN_ODI_2026_FC-WEB.jpg",
-      "language": null,
+      "category": "Motorsports",
+      "title": "[DRM] ENG | Qualifying Session",
+      "tournament": null,
+      "match_id": "139663",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg",
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-flive.fancode.com/mumbai/139663_english_dash_8716_1drmta-di_h264/index.mpd",
+        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/139663_english_dash_8716_1drmta-di_h264/index.mpd",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": null,
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "South Africa Vs Bangladesh",
+      "tournament": "Bangladesh tour of South Africa, 2026",
+      "match_id": "4250653",
+      "status": "LIVE",
+      "startTime": "05:00:00 PM 04-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/SA_vs_BAN_ODI_2026_FC-WEB.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/index.m3u8",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250653_english_hls_68885284ec92350_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
