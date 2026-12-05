@@ -1,9 +1,9 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "5/12/2026, 8:39:58 am",
+  "updatedAt": "5/12/2026, 8:50:14 am",
   "total_matches": 40,
-  "live_matches": 5,
-  "upcoming_matches": 35,
+  "live_matches": 6,
+  "upcoming_matches": 34,
   "matches": [
     {
       "category": "Cricket",
@@ -172,31 +172,45 @@
     },
     {
       "category": "Cricket",
+      "title": "Bahrain Vs Bhutan",
+      "tournament": "Gelephu Men's T20I Series 2026",
+      "match_id": "4251319",
+      "status": "LIVE",
+      "startTime": "09:00:00 AM 05-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251319_53177_BRN_BHU_fc-app.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/index.m3u8",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
+    {
+      "category": "Cricket",
       "title": "Sydney Sixers Women vs Perth Scorchers Women",
       "tournament": "Women's Big Bash League, 2026",
       "match_id": "4250429",
       "status": "UPCOMING",
       "startTime": "01:50:00 PM 05-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/WBBL_1796304689833.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Cricket",
-      "title": "Bahrain vs Bhutan",
-      "tournament": "Gelephu Men's T20I Series 2026",
-      "match_id": "4251319",
-      "status": "UPCOMING",
-      "startTime": "09:00:00 AM 05-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251319_53177_BRN_BHU_fc-web.jpg",
       "language": null,
       "streams": {
         "primary": null,
