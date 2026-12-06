@@ -1,9 +1,9 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "6/12/2026, 10:32:05 pm",
+  "updatedAt": "6/12/2026, 10:57:29 pm",
   "total_matches": 39,
-  "live_matches": 5,
-  "upcoming_matches": 34,
+  "live_matches": 6,
+  "upcoming_matches": 33,
   "matches": [
     {
       "category": "Cricket",
@@ -74,10 +74,10 @@
     {
       "category": "Football",
       "title": "[DRM] ENG | Getafe Cf Vs Valencia Cf",
-      "tournament": "LALIGA 2026-27",
+      "tournament": null,
       "match_id": "4247711",
       "status": "LIVE",
-      "startTime": "11:00:00 PM 06-12-2026",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-App.png",
       "language": "ENGLISH",
       "streams": {
@@ -123,6 +123,39 @@
             "540p": "https://in-mc-vod.fancode.com/mumbai/4251170_english_hls_9d794d59cc20597_7ta-di_h264/540p.m3u8",
             "720p": "https://in-mc-vod.fancode.com/mumbai/4251170_english_hls_9d794d59cc20597_7ta-di_h264/720p.m3u8",
             "1080p": "https://in-mc-vod.fancode.com/mumbai/4251170_english_hls_9d794d59cc20597_7ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Sporting De Gijón Vs Granada",
+      "tournament": null,
+      "match_id": "4251171",
+      "status": "LIVE",
+      "startTime": null,
+      "image": "https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_SPORTY_APP.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/index.m3u8",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/1080p.m3u8"
           },
           "cookie": null,
           "expires": null,
@@ -279,25 +312,6 @@
     },
     {
       "category": "Football",
-      "title": "Sporting de Gijón vs Granada",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "match_id": "4251171",
-      "status": "UPCOMING",
-      "startTime": "11:00:00 PM 06-12-2026",
-      "image": "https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_APP.png",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
-      "category": "Football",
       "title": "Pakhtakor Tashkent vs Tractor",
       "tournament": "AFC Champions League Elite 2026-27",
       "match_id": "4248760",
@@ -430,25 +444,6 @@
       "auto_streams": null
     },
     {
-      "category": "Golf",
-      "title": "ATL vs LA",
-      "tournament": "WTGL 2026",
-      "match_id": "4250619",
-      "status": "UPCOMING",
-      "startTime": "05:30:00 AM 07-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
       "category": "Football",
       "title": "Cordoba vs Las Palmas",
       "tournament": "LALIGA Hypermotion 2026-27",
@@ -475,6 +470,25 @@
       "status": "UPCOMING",
       "startTime": "01:30:00 AM 08-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4247708_53004_SEV_MAG_FC-Web.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Golf",
+      "title": "ATL vs LA",
+      "tournament": "WTGL 2026",
+      "match_id": "4250619",
+      "status": "UPCOMING",
+      "startTime": "05:30:00 AM 07-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
       "language": null,
       "streams": {
         "primary": null,
