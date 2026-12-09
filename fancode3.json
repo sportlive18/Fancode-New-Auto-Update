@@ -1,9 +1,9 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "9/12/2026, 12:32:53 pm",
+  "updatedAt": "9/12/2026, 12:53:14 pm",
   "total_matches": 37,
-  "live_matches": 3,
-  "upcoming_matches": 34,
+  "live_matches": 4,
+  "upcoming_matches": 33,
   "matches": [
     {
       "category": "Cricket",
@@ -106,22 +106,36 @@
     },
     {
       "category": "Cricket",
-      "title": "Nepal A vs Maldives",
+      "title": "Nepal A Vs Maldives",
       "tournament": "Gelephu Men's T20I Series 2026",
       "match_id": "4251326",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "startTime": "01:00:00 PM 09-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_NEP-A_MDV_fc-web.jpg",
-      "language": null,
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_NEP-A_MDV_fc-app.jpg",
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251326_english_hls_ac700f12b087259_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
