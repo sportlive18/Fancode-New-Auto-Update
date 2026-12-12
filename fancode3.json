@@ -1,10 +1,43 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "12/12/2026, 2:26:28 pm",
+  "updatedAt": "12/12/2026, 2:54:21 pm",
   "total_matches": 35,
-  "live_matches": 5,
-  "upcoming_matches": 30,
+  "live_matches": 6,
+  "upcoming_matches": 29,
   "matches": [
+    {
+      "category": "Cricket",
+      "title": "Melbourne Renegades Vs Perth Scorchers",
+      "tournament": "Big Bash League, 2026/27",
+      "match_id": "4251267",
+      "status": "LIVE",
+      "startTime": "03:20:00 PM 12-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-app.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/index.m3u8",
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251267_english_hls_9113376dfa57121_7ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
+    },
     {
       "category": "Cricket",
       "title": "Muscat Thunderers Vs Majees Titans",
@@ -169,25 +202,6 @@
           "expire_date": null
         }
       }
-    },
-    {
-      "category": "Cricket",
-      "title": "Melbourne Renegades vs Perth Scorchers",
-      "tournament": "Big Bash League, 2026/27",
-      "match_id": "4251267",
-      "status": "UPCOMING",
-      "startTime": "03:20:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251267_53175_REN_SCO_fc-web_1796900346476.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
     },
     {
       "category": "Cricket",
