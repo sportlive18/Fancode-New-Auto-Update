@@ -1,22 +1,22 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "15/12/2026, 3:00:55 am",
-  "total_matches": 38,
+  "updatedAt": "15/12/2026, 4:27:27 am",
+  "total_matches": 37,
   "live_matches": 1,
-  "upcoming_matches": 37,
+  "upcoming_matches": 36,
   "matches": [
     {
-      "category": "Football",
-      "title": "[DRM] ENG | Rcd Espanyol Vs Rc Celta",
-      "tournament": null,
-      "match_id": "4247720",
+      "category": "Cricket",
+      "title": "Act Meteors Vs New South Wales Breakers",
+      "tournament": "Women's National Cricket League, 2026/27",
+      "match_id": "4249535",
       "status": "LIVE",
-      "startTime": null,
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247720_53004_ESL_CEV_FC-App.png",
+      "startTime": "04:30:00 AM 15-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249535_53075_AM-W_NSW-W_fc-web.jpg",
       "language": "ENGLISH",
       "streams": {
-        "primary": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
@@ -24,31 +24,19 @@
       },
       "auto_streams": {
         "ENGLISH": {
-          "streams": null,
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4249535_english_hls_c62d2f681b92878_1ta-di_h264/1080p.m3u8"
+          },
           "cookie": null,
           "expires": null,
           "expire_date": null
         }
       }
-    },
-    {
-      "category": "Cricket",
-      "title": "ACT Meteors vs New South Wales Breakers",
-      "tournament": "Women's National Cricket League, 2026/27",
-      "match_id": "4249535",
-      "status": "UPCOMING",
-      "startTime": "04:30:00 AM 15-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249535_53075_AM-W_NSW-W_fc-web.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
     },
     {
       "category": "Cricket",
