@@ -1,9 +1,9 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "14/12/2026, 10:09:31 am",
+  "updatedAt": "14/12/2026, 10:51:21 am",
   "total_matches": 37,
-  "live_matches": 3,
-  "upcoming_matches": 34,
+  "live_matches": 4,
+  "upcoming_matches": 33,
   "matches": [
     {
       "category": "Cricket",
@@ -106,22 +106,36 @@
     },
     {
       "category": "Cricket",
-      "title": "Bengaluru Thunders vs Mumbai Xtreme",
-      "tournament": "Super T10 League 2026",
+      "title": "Bengaluru Thunders Vs Mumbai Xtreme",
+      "tournament": null,
       "match_id": "4251575",
-      "status": "UPCOMING",
-      "startTime": "11:00:00 AM 14-12-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251575_english_hls_0d860677c252538_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
