@@ -1,28 +1,42 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "19/12/2026, 4:31:23 am",
+  "updatedAt": "19/12/2026, 4:51:43 am",
   "total_matches": 36,
-  "live_matches": 0,
-  "upcoming_matches": 36,
+  "live_matches": 1,
+  "upcoming_matches": 35,
   "matches": [
     {
       "category": "Cricket",
-      "title": "Tasmania Women vs Victoria Women",
-      "tournament": "Women's National Cricket League, 2026-27",
+      "title": "Tasmania Women Vs Victoria Women",
+      "tournament": null,
       "match_id": "4249538",
-      "status": "UPCOMING",
-      "startTime": "05:00:00 AM 19-12-2026",
+      "status": "LIVE",
+      "startTime": null,
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4249538_english_hls_bcc29fc14161535_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
@@ -576,25 +590,6 @@
       "auto_streams": null
     },
     {
-      "category": "Hockey",
-      "title": "Spain Women vs Germany Women",
-      "tournament": "FIH Pro League Women's Season 8 2026",
-      "match_id": "4251433",
-      "status": "UPCOMING",
-      "startTime": "09:30:00 PM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg",
-      "language": null,
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": null
-    },
-    {
       "category": "Cricket",
       "title": "Namibia vs United Arab Emirates",
       "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
@@ -621,6 +616,25 @@
       "status": "UPCOMING",
       "startTime": "08:45:00 AM 20-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251199_53172_ITA_JSY_FC-Web.png",
+      "language": null,
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      },
+      "auto_streams": null
+    },
+    {
+      "category": "Hockey",
+      "title": "Spain Women vs Germany Women",
+      "tournament": "FIH Pro League Women's Season 8 2026",
+      "match_id": "4251433",
+      "status": "UPCOMING",
+      "startTime": "09:30:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251433_53183_SPA-W_GER-W_FC-WEB.jpg",
       "language": null,
       "streams": {
         "primary": null,
