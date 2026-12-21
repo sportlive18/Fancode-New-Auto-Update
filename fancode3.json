@@ -1,9 +1,9 @@
 {
   "name": "FanCode Live Matches API",
-  "updatedAt": "21/12/2026, 5:07:11 am",
+  "updatedAt": "21/12/2026, 6:05:10 am",
   "total_matches": 34,
-  "live_matches": 1,
-  "upcoming_matches": 33,
+  "live_matches": 2,
+  "upcoming_matches": 32,
   "matches": [
     {
       "category": "Cricket",
@@ -40,22 +40,36 @@
     },
     {
       "category": "Cricket",
-      "title": "New Zealand vs Australia",
+      "title": "New Zealand Vs Australia",
       "tournament": "New Zealand tour of Australia, 2026-27",
       "match_id": "4250960",
-      "status": "PAUSED",
+      "status": "LIVE",
       "startTime": "06:00:00 AM 17-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "language": null,
+      "language": "ENGLISH",
       "streams": {
-        "primary": null,
-        "fancode_cdn": null,
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
         "backup": {}
       },
-      "auto_streams": null
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/1080p.m3u8"
+          },
+          "cookie": null,
+          "expires": null,
+          "expire_date": null
+        }
+      }
     },
     {
       "category": "Cricket",
